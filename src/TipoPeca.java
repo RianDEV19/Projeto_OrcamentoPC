@@ -1,0 +1,9 @@
+public enum TipoPeca {
+    PROCESSADOR,
+    FONTE,
+    ARMAZENAMENTO,
+    PLACA_MAE,
+    MEMORIA_RAM,
+    PLACA_DE_VIDEO,
+    GABINETE
+}

@@ -1,0 +1,19 @@
+# Compilados do Java
+*.class
+*.jar
+*.war
+out/
+
+# Arquivos do IntelliJ IDEA (a IDE que estás a usar)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Maven e Gradle (se o teu projeto usar)
+target/
+build/
+.gradle/
+
+# Log files
+*.log
